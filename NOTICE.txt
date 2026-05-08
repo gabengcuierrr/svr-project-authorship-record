@@ -1,0 +1,10 @@
+Copyright (c) 2026 GitHub user gabengcuierrr
+
+This project was independently developed by the author.
+
+This repository is published for authorship verification and code-protection purposes only.
+No permission is granted for resale, redistribution, commercial use, or derivative use without written authorization.
+
+The code, figures, result files, and documentation may not be represented as the work of another person.
+
+Do not include personal information, private data, confidential materials, access credentials, or third-party proprietary content in any public repository.

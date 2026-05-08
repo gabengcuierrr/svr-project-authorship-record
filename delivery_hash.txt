@@ -1,0 +1,14 @@
+Project: SVR project
+Author: GitHub user gabengcuierrr
+Record date: 2026-05-08
+Source/result package filename: svr.zip
+Source/result package size: 8785000 bytes
+SHA256: 7c8c7328a87faef1fdeede9c9421fcb0c17fd98856e2a915fd28b0d4370fe85b
+
+Purpose:
+This file records the cryptographic hash of the complete source/result package retained by the author.
+The complete package can be verified by recalculating its SHA256 hash and comparing it with the value above.
+
+Important:
+This record is for authorship verification, code-protection, and integrity verification only.
+Do not publish personal information, private data, confidential materials, access credentials, or third-party proprietary content.
